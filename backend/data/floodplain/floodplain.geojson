@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone": "AE"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-95.7062, 31.9622],
+            [-95.7040, 31.9622],
+            [-95.7040, 31.9637],
+            [-95.7062, 31.9637],
+            [-95.7062, 31.9622]
+          ]
+        ]
+      }
+    }
+  ]
+}
